@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastUpdate": "2026-12-06",
-    "window": "프레임 합구매/attach=최근3개월, 매트리스 교차=최근6개월, 객단가=최근3개월 (유저단위·롤링, CURRENT_DATE 자동, 기준 2026-12-06)",
+    "lastUpdate": "2026-12-07",
+    "window": "프레임 합구매/attach=최근3개월, 매트리스 교차=최근6개월, 객단가=최근3개월 (유저단위·롤링, CURRENT_DATE 자동, 기준 2026-12-07)",
     "note": "매트리스 객단가는 표시가와 다름(사이즈×경도별). 방수커버 옵션 제외. attach=프레임과 함께 팔린 매트리스(매트리스 PID 매출엔 미포함).",
     "source": "commerce_gross_profit_orders × commerce_snapshot_production_options(옵션명 explain)",
     "cosellUpdate": "전 프레임 확장 2026-07-02"
@@ -47,6 +47,194 @@
     }
   },
   "decomp": {
+    "3607491": [
+      {
+        "name": "단단한 타입(미디엄 하드)",
+        "size": "SS",
+        "hardness": "미디엄하드",
+        "qty": 54,
+        "unit": 349900,
+        "gmv": 18894600
+      },
+      {
+        "name": "포근한 타입(미디엄 소프트)",
+        "size": "SS",
+        "hardness": "미디엄소프트",
+        "qty": 45,
+        "unit": 349900,
+        "gmv": 15745500
+      },
+      {
+        "name": "단단한 타입(미디엄 하드)",
+        "size": "Q",
+        "hardness": "미디엄하드",
+        "qty": 31,
+        "unit": 499900,
+        "gmv": 15496900
+      },
+      {
+        "name": "단단한 타입(미디엄 하드)",
+        "size": "D",
+        "hardness": "미디엄하드",
+        "qty": 30,
+        "unit": 449900,
+        "gmv": 13497000
+      },
+      {
+        "name": "포근한 타입(미디엄 소프트)",
+        "size": "Q",
+        "hardness": "미디엄소프트",
+        "qty": 24,
+        "unit": 499900,
+        "gmv": 11997600
+      },
+      {
+        "name": "포근한 타입(미디엄 소프트)",
+        "size": "D",
+        "hardness": "미디엄소프트",
+        "qty": 26,
+        "unit": 449900,
+        "gmv": 11697400
+      },
+      {
+        "name": "단단한 타입(미디엄 하드)",
+        "size": "K",
+        "hardness": "미디엄하드",
+        "qty": 14,
+        "unit": 569900,
+        "gmv": 7978600
+      },
+      {
+        "name": "포근한 타입(미디엄 소프트)",
+        "size": "K",
+        "hardness": "미디엄소프트",
+        "qty": 11,
+        "unit": 569900,
+        "gmv": 6268900
+      },
+      {
+        "name": "포근한 타입(미디엄 소프트)",
+        "size": "LK",
+        "hardness": "미디엄소프트",
+        "qty": 1,
+        "unit": 649000,
+        "gmv": 649000
+      }
+    ],
+    "1089824": [
+      {
+        "name": "미디엄하드",
+        "size": "SS",
+        "hardness": "미디엄하드",
+        "qty": 272,
+        "unit": 199900,
+        "gmv": 54372800
+      },
+      {
+        "name": "미디엄소프트",
+        "size": "SS",
+        "hardness": "미디엄소프트",
+        "qty": 186,
+        "unit": 199900,
+        "gmv": 37181400
+      },
+      {
+        "name": "미디엄하드",
+        "size": "D",
+        "hardness": "미디엄하드",
+        "qty": 131,
+        "unit": 249900,
+        "gmv": 32736900
+      },
+      {
+        "name": "미디엄하드",
+        "size": "Q",
+        "hardness": "미디엄하드",
+        "qty": 115,
+        "unit": 269900,
+        "gmv": 31038500
+      },
+      {
+        "name": "미디엄소프트",
+        "size": "Q",
+        "hardness": "미디엄소프트",
+        "qty": 100,
+        "unit": 269900,
+        "gmv": 26990000
+      },
+      {
+        "name": "하드",
+        "size": "SS",
+        "hardness": "",
+        "qty": 153,
+        "unit": 149900,
+        "gmv": 22934700
+      },
+      {
+        "name": "미디엄소프트",
+        "size": "D",
+        "hardness": "미디엄소프트",
+        "qty": 90,
+        "unit": 249900,
+        "gmv": 22491000
+      },
+      {
+        "name": "하드",
+        "size": "Q",
+        "hardness": "",
+        "qty": 53,
+        "unit": 199900,
+        "gmv": 10594700
+      },
+      {
+        "name": "하드",
+        "size": "S",
+        "hardness": "",
+        "qty": 63,
+        "unit": 109900,
+        "gmv": 6923700
+      },
+      {
+        "name": "소프트",
+        "size": "SS",
+        "hardness": "",
+        "qty": 24,
+        "unit": 269900,
+        "gmv": 6477600
+      },
+      {
+        "name": "미디엄하드",
+        "size": "S",
+        "hardness": "미디엄하드",
+        "qty": 21,
+        "unit": 179900,
+        "gmv": 3777900
+      },
+      {
+        "name": "미디엄소프트",
+        "size": "S",
+        "hardness": "미디엄소프트",
+        "qty": 19,
+        "unit": 179900,
+        "gmv": 3418100
+      },
+      {
+        "name": "소프트",
+        "size": "Q",
+        "hardness": "",
+        "qty": 9,
+        "unit": 339900,
+        "gmv": 3059100
+      },
+      {
+        "name": "소프트",
+        "size": "S",
+        "hardness": "",
+        "qty": 4,
+        "unit": 239900,
+        "gmv": 959600
+      }
+    ],
     "3121605": [
       {
         "name": "미디엄 하드",
@@ -73,6 +261,14 @@
         "gmv": 13520000
       },
       {
+        "name": "미디엄",
+        "size": "K",
+        "hardness": "미디엄",
+        "qty": 9,
+        "unit": 1490000,
+        "gmv": 13410000
+      },
+      {
         "name": "미디엄 소프트",
         "size": "Q",
         "hardness": "미디엄소프트",
@@ -81,12 +277,12 @@
         "gmv": 12900000
       },
       {
-        "name": "미디엄",
-        "size": "K",
-        "hardness": "미디엄",
-        "qty": 8,
-        "unit": 1490000,
-        "gmv": 11920000
+        "name": "미디엄 소프트",
+        "size": "LK",
+        "hardness": "미디엄소프트",
+        "qty": 7,
+        "unit": 1690000,
+        "gmv": 11830000
       },
       {
         "name": "미디엄 하드",
@@ -103,14 +299,6 @@
         "qty": 7,
         "unit": 1490000,
         "gmv": 10430000
-      },
-      {
-        "name": "미디엄 소프트",
-        "size": "LK",
-        "hardness": "미디엄소프트",
-        "qty": 6,
-        "unit": 1690000,
-        "gmv": 10140000
       },
       {
         "name": "미디엄",
@@ -143,194 +331,6 @@
         "qty": 5,
         "unit": 1490000,
         "gmv": 7450000
-      }
-    ],
-    "3607491": [
-      {
-        "name": "단단한 타입(미디엄 하드)",
-        "size": "SS",
-        "hardness": "미디엄하드",
-        "qty": 55,
-        "unit": 349900,
-        "gmv": 19244500
-      },
-      {
-        "name": "포근한 타입(미디엄 소프트)",
-        "size": "SS",
-        "hardness": "미디엄소프트",
-        "qty": 46,
-        "unit": 349900,
-        "gmv": 16095400
-      },
-      {
-        "name": "단단한 타입(미디엄 하드)",
-        "size": "Q",
-        "hardness": "미디엄하드",
-        "qty": 31,
-        "unit": 499900,
-        "gmv": 15496900
-      },
-      {
-        "name": "단단한 타입(미디엄 하드)",
-        "size": "D",
-        "hardness": "미디엄하드",
-        "qty": 31,
-        "unit": 449900,
-        "gmv": 13946900
-      },
-      {
-        "name": "포근한 타입(미디엄 소프트)",
-        "size": "D",
-        "hardness": "미디엄소프트",
-        "qty": 26,
-        "unit": 449900,
-        "gmv": 11697400
-      },
-      {
-        "name": "포근한 타입(미디엄 소프트)",
-        "size": "Q",
-        "hardness": "미디엄소프트",
-        "qty": 23,
-        "unit": 499900,
-        "gmv": 11497700
-      },
-      {
-        "name": "단단한 타입(미디엄 하드)",
-        "size": "K",
-        "hardness": "미디엄하드",
-        "qty": 14,
-        "unit": 569900,
-        "gmv": 7978600
-      },
-      {
-        "name": "포근한 타입(미디엄 소프트)",
-        "size": "K",
-        "hardness": "미디엄소프트",
-        "qty": 12,
-        "unit": 569900,
-        "gmv": 6838800
-      },
-      {
-        "name": "포근한 타입(미디엄 소프트)",
-        "size": "LK",
-        "hardness": "미디엄소프트",
-        "qty": 1,
-        "unit": 649000,
-        "gmv": 649000
-      }
-    ],
-    "1089824": [
-      {
-        "name": "미디엄하드",
-        "size": "SS",
-        "hardness": "미디엄하드",
-        "qty": 276,
-        "unit": 199900,
-        "gmv": 55172400
-      },
-      {
-        "name": "미디엄소프트",
-        "size": "SS",
-        "hardness": "미디엄소프트",
-        "qty": 188,
-        "unit": 199900,
-        "gmv": 37581200
-      },
-      {
-        "name": "미디엄하드",
-        "size": "D",
-        "hardness": "미디엄하드",
-        "qty": 131,
-        "unit": 249900,
-        "gmv": 32736900
-      },
-      {
-        "name": "미디엄하드",
-        "size": "Q",
-        "hardness": "미디엄하드",
-        "qty": 115,
-        "unit": 269900,
-        "gmv": 31038500
-      },
-      {
-        "name": "미디엄소프트",
-        "size": "Q",
-        "hardness": "미디엄소프트",
-        "qty": 100,
-        "unit": 269900,
-        "gmv": 26990000
-      },
-      {
-        "name": "하드",
-        "size": "SS",
-        "hardness": "",
-        "qty": 154,
-        "unit": 149900,
-        "gmv": 23084600
-      },
-      {
-        "name": "미디엄소프트",
-        "size": "D",
-        "hardness": "미디엄소프트",
-        "qty": 91,
-        "unit": 249900,
-        "gmv": 22740900
-      },
-      {
-        "name": "하드",
-        "size": "Q",
-        "hardness": "",
-        "qty": 52,
-        "unit": 199900,
-        "gmv": 10394800
-      },
-      {
-        "name": "하드",
-        "size": "S",
-        "hardness": "",
-        "qty": 62,
-        "unit": 109900,
-        "gmv": 6813800
-      },
-      {
-        "name": "소프트",
-        "size": "SS",
-        "hardness": "",
-        "qty": 23,
-        "unit": 269900,
-        "gmv": 6207700
-      },
-      {
-        "name": "미디엄하드",
-        "size": "S",
-        "hardness": "미디엄하드",
-        "qty": 21,
-        "unit": 179900,
-        "gmv": 3777900
-      },
-      {
-        "name": "소프트",
-        "size": "Q",
-        "hardness": "",
-        "qty": 9,
-        "unit": 339900,
-        "gmv": 3059100
-      },
-      {
-        "name": "미디엄소프트",
-        "size": "S",
-        "hardness": "미디엄소프트",
-        "qty": 16,
-        "unit": 179900,
-        "gmv": 2878400
-      },
-      {
-        "name": "소프트",
-        "size": "S",
-        "hardness": "",
-        "qty": 4,
-        "unit": 239900,
-        "gmv": 959600
       }
     ]
   },
@@ -367,8 +367,8 @@
     },
     {
       "yyyymm": "202612",
-      "gmv": 13304420,
-      "qty": 49
+      "gmv": 14033820,
+      "qty": 58
     }
   ],
   "cosell": [
@@ -555,26 +555,26 @@
   ],
   "cosell_summary": {
     "method": "유저단위(별도 매트리스PID OR 프레임옵션 매트리스). 전 layer 침대프레임(수납/일반/깔판).",
-    "frame_users": 4137,
-    "bought_mat": 1936,
-    "rate_pct": 46.8,
-    "our": 1114,
-    "comp_only": 822,
-    "opt_mat": 982,
-    "leak_pct": 42.5,
+    "frame_users": 4121,
+    "bought_mat": 1933,
+    "rate_pct": 46.9,
+    "our": 1115,
+    "comp_only": 818,
+    "opt_mat": 984,
+    "leak_pct": 42.3,
     "market_rate_pct": 35.1,
     "window": "프레임 최근3개월 / 매트리스 최근6개월 (유저단위, 옵션매트 복구·400일창)",
     "note": "우리(옵션매트 포함) 포착 vs 경쟁 유출이 핵심. 옵션매트리스=자사 포착."
   },
   "cosell_by_tier": {
     "studio": {
-      "frame_users": 729,
-      "bought_mat": 172,
+      "frame_users": 719,
+      "bought_mat": 168,
       "our": 54,
-      "comp_only": 118,
+      "comp_only": 114,
       "opt_mat": 38,
-      "rate_pct": 23.6,
-      "leak_pct": 68.6,
+      "rate_pct": 23.4,
+      "leak_pct": 67.9,
       "dest": [
         {
           "pid": "opt",
@@ -590,9 +590,9 @@
           "name": "수면밀도",
           "brand": "수면밀도",
           "is_self": false,
-          "users": 49,
-          "qty": 82,
-          "gmv": 35413300
+          "users": 45,
+          "qty": 76,
+          "gmv": 32608400
         },
         {
           "pid": "3121605",
@@ -608,9 +608,9 @@
           "name": "웰퍼니쳐",
           "brand": "웰퍼니쳐",
           "is_self": false,
-          "users": 12,
-          "qty": 24,
-          "gmv": 7444100
+          "users": 13,
+          "qty": 26,
+          "gmv": 7983000
         },
         {
           "pid": "3607491",
@@ -642,22 +642,22 @@
       ]
     },
     "basic": {
-      "frame_users": 1744,
-      "bought_mat": 935,
-      "our": 538,
+      "frame_users": 1752,
+      "bought_mat": 938,
+      "our": 541,
       "comp_only": 397,
-      "opt_mat": 486,
-      "rate_pct": 53.6,
-      "leak_pct": 42.5,
+      "opt_mat": 489,
+      "rate_pct": 53.5,
+      "leak_pct": 42.3,
       "dest": [
         {
           "pid": "opt",
           "name": "프레임옵션 매트리스(자사)",
           "brand": "오늘의집 layer",
           "is_self": true,
-          "users": 486,
-          "qty": 547,
-          "gmv": 110644350
+          "users": 489,
+          "qty": 551,
+          "gmv": 111386750
         },
         {
           "pid": "1590911",
@@ -700,47 +700,47 @@
           "name": "휴도",
           "brand": "휴도",
           "is_self": false,
-          "users": 34,
-          "qty": 45,
-          "gmv": 7231200
+          "users": 35,
+          "qty": 46,
+          "gmv": 7400200
         },
         {
           "pid": "329364",
           "name": "휴도",
           "brand": "휴도",
           "is_self": false,
-          "users": 31,
-          "qty": 40,
-          "gmv": 5728000
+          "users": 30,
+          "qty": 39,
+          "gmv": 5589000
         }
       ]
     },
     "refine": {
-      "frame_users": 1664,
-      "bought_mat": 829,
-      "our": 522,
+      "frame_users": 1650,
+      "bought_mat": 827,
+      "our": 520,
       "comp_only": 307,
-      "opt_mat": 458,
-      "rate_pct": 49.8,
-      "leak_pct": 37.0,
+      "opt_mat": 457,
+      "rate_pct": 50.1,
+      "leak_pct": 37.1,
       "dest": [
         {
           "pid": "opt",
           "name": "프레임옵션 매트리스(자사)",
           "brand": "오늘의집 layer",
           "is_self": true,
-          "users": 458,
-          "qty": 553,
-          "gmv": 162148610
+          "users": 457,
+          "qty": 551,
+          "gmv": 160596520
         },
         {
           "pid": "1590911",
           "name": "수면밀도",
           "brand": "수면밀도",
           "is_self": false,
-          "users": 76,
-          "qty": 131,
-          "gmv": 48196000
+          "users": 74,
+          "qty": 130,
+          "gmv": 47707900
         },
         {
           "pid": "858905",
@@ -748,172 +748,56 @@
           "brand": "웰퍼니쳐",
           "is_self": false,
           "users": 50,
-          "qty": 71,
-          "gmv": 20542500
-        },
-        {
-          "pid": "2166667",
-          "name": "금성침대",
-          "brand": "금성침대",
-          "is_self": false,
-          "users": 19,
-          "qty": 32,
-          "gmv": 12662800
+          "qty": 70,
+          "gmv": 20562600
         },
         {
           "pid": "3607491",
           "name": "refine매트리스(우리)",
           "brand": "오늘의집 layer",
           "is_self": true,
-          "users": 23,
-          "qty": 30,
-          "gmv": 10751000
+          "users": 22,
+          "qty": 29,
+          "gmv": 10401100
         },
         {
           "pid": "1089824",
           "name": "basic매트리스(우리)",
           "brand": "오늘의집 layer",
           "is_self": true,
-          "users": 35,
-          "qty": 48,
-          "gmv": 8733200
+          "users": 34,
+          "qty": 50,
+          "gmv": 9153000
+        },
+        {
+          "pid": "1525743",
+          "name": "웰퍼니쳐",
+          "brand": "웰퍼니쳐",
+          "is_self": false,
+          "users": 20,
+          "qty": 34,
+          "gmv": 6331400
         },
         {
           "pid": "4251855",
           "name": "휴도",
           "brand": "휴도",
           "is_self": false,
-          "users": 21,
-          "qty": 31,
-          "gmv": 4913300
+          "users": 22,
+          "qty": 33,
+          "gmv": 5140200
         }
       ]
     }
   },
   "mat_to_frame_by_tier": {
-    "basic": {
-      "mat_users": 1183,
-      "bought_frame": 614,
-      "our": 76,
-      "comp_only": 538,
-      "rate_pct": 51.9,
-      "leak_pct": 87.6,
-      "dest": [
-        {
-          "pid": "2093235",
-          "name": "[오늘의집 단독] 로우슬립 저상형 침대프레임 MS/S/SS/D/Q/K/LK (높이선택)",
-          "brand": "바스포르",
-          "is_self": false,
-          "users": 86,
-          "gmv": 12188000
-        },
-        {
-          "pid": "1243313",
-          "name": "바른 수납 침대프레임, 무헤드/LED헤드, SS/Q",
-          "brand": "오늘의집 layer",
-          "is_self": true,
-          "users": 38,
-          "gmv": 12040200
-        },
-        {
-          "pid": "4066866",
-          "name": "[오늘의집 단독] 모보 패브릭 리프트업 수납 침대 프레임 SS/D/Q 2colors",
-          "brand": "눅텐",
-          "is_self": false,
-          "users": 33,
-          "gmv": 12448400
-        },
-        {
-          "pid": "3603649",
-          "name": "[오늘의집 단독] 단하루 103,200원 노엘 반자동 리프트업 통수납 침대프레임 SS/Q",
-          "brand": "크라운퍼니쳐",
-          "is_self": false,
-          "users": 25,
-          "gmv": 6970000
-        },
-        {
-          "pid": "3858646",
-          "name": "두 배 더 깊어진 빅수납 침대프레임 3colors, SS/D/Q,K",
-          "brand": "오늘의집 layer",
-          "is_self": true,
-          "users": 23,
-          "gmv": 10703900
-        },
-        {
-          "pid": "2993105",
-          "name": "[오늘의집 단독] 베리엘 LED조명 3단 서랍 수납 침대프레임 SS/D/Q&K/LK",
-          "brand": "삼익가구",
-          "is_self": false,
-          "users": 21,
-          "gmv": 5977600
-        }
-      ]
-    },
-    "refine": {
-      "mat_users": 248,
-      "bought_frame": 154,
-      "our": 44,
-      "comp_only": 110,
-      "rate_pct": 62.1,
-      "leak_pct": 71.4,
-      "dest": [
-        {
-          "pid": "1243313",
-          "name": "바른 수납 침대프레임, 무헤드/LED헤드, SS/Q",
-          "brand": "오늘의집 layer",
-          "is_self": true,
-          "users": 12,
-          "gmv": 3958800
-        },
-        {
-          "pid": "3858646",
-          "name": "두 배 더 깊어진 빅수납 침대프레임 3colors, SS/D/Q,K",
-          "brand": "오늘의집 layer",
-          "is_self": true,
-          "users": 11,
-          "gmv": 5305800
-        },
-        {
-          "pid": "2093235",
-          "name": "[오늘의집 단독] 로우슬립 저상형 침대프레임 MS/S/SS/D/Q/K/LK (높이선택)",
-          "brand": "바스포르",
-          "is_self": false,
-          "users": 10,
-          "gmv": 1478000
-        },
-        {
-          "pid": "4066866",
-          "name": "[오늘의집 단독] 모보 패브릭 리프트업 수납 침대 프레임 SS/D/Q 2colors",
-          "brand": "눅텐",
-          "is_self": false,
-          "users": 6,
-          "gmv": 2397400
-        },
-        {
-          "pid": "2352818",
-          "name": "[오늘의집단독] 20%쿠폰ㅣ드레스덴 조야패브릭 호텔식 침대프레임 SS/Q/K/LK/CK",
-          "brand": "데일리리빙",
-          "is_self": false,
-          "users": 6,
-          "gmv": 1744000
-        },
-        {
-          "pid": "3603649",
-          "name": "[오늘의집 단독] 단하루 103,200원 노엘 반자동 리프트업 통수납 침대프레임 SS/Q",
-          "brand": "크라운퍼니쳐",
-          "is_self": false,
-          "users": 6,
-          "gmv": 1563000
-        }
-      ]
-    },
     "studio": {
-      "mat_users": 138,
-      "bought_frame": 69,
+      "mat_users": 139,
+      "bought_frame": 70,
       "our": 18,
-      "comp_only": 51,
-      "rate_pct": 50.0,
-      "leak_pct": 73.9,
+      "comp_only": 52,
+      "rate_pct": 50.4,
+      "leak_pct": 74.3,
       "dest": [
         {
           "pid": "2352818",
@@ -964,6 +848,122 @@
           "gmv": 5739800
         }
       ]
+    },
+    "basic": {
+      "mat_users": 1182,
+      "bought_frame": 609,
+      "our": 74,
+      "comp_only": 535,
+      "rate_pct": 51.5,
+      "leak_pct": 87.8,
+      "dest": [
+        {
+          "pid": "2093235",
+          "name": "[오늘의집 단독] 로우슬립 저상형 침대프레임 MS/S/SS/D/Q/K/LK (높이선택)",
+          "brand": "바스포르",
+          "is_self": false,
+          "users": 87,
+          "gmv": 12476000
+        },
+        {
+          "pid": "1243313",
+          "name": "바른 수납 침대프레임, 무헤드/LED헤드, SS/Q",
+          "brand": "오늘의집 layer",
+          "is_self": true,
+          "users": 37,
+          "gmv": 11586300
+        },
+        {
+          "pid": "4066866",
+          "name": "[오늘의집 단독] 모보 패브릭 리프트업 수납 침대 프레임 SS/D/Q 2colors",
+          "brand": "눅텐",
+          "is_self": false,
+          "users": 32,
+          "gmv": 12092500
+        },
+        {
+          "pid": "3603649",
+          "name": "[오늘의집 단독] 단하루 103,200원 노엘 반자동 리프트업 통수납 침대프레임 SS/Q",
+          "brand": "크라운퍼니쳐",
+          "is_self": false,
+          "users": 24,
+          "gmv": 6651000
+        },
+        {
+          "pid": "3858646",
+          "name": "두 배 더 깊어진 빅수납 침대프레임 3colors, SS/D/Q,K",
+          "brand": "오늘의집 layer",
+          "is_self": true,
+          "users": 22,
+          "gmv": 10069900
+        },
+        {
+          "pid": "2993105",
+          "name": "[오늘의집 단독] 베리엘 LED조명 3단 서랍 수납 침대프레임 SS/D/Q&K/LK",
+          "brand": "삼익가구",
+          "is_self": false,
+          "users": 21,
+          "gmv": 5977600
+        }
+      ]
+    },
+    "refine": {
+      "mat_users": 245,
+      "bought_frame": 154,
+      "our": 43,
+      "comp_only": 111,
+      "rate_pct": 62.9,
+      "leak_pct": 72.1,
+      "dest": [
+        {
+          "pid": "1243313",
+          "name": "바른 수납 침대프레임, 무헤드/LED헤드, SS/Q",
+          "brand": "오늘의집 layer",
+          "is_self": true,
+          "users": 12,
+          "gmv": 3958800
+        },
+        {
+          "pid": "3858646",
+          "name": "두 배 더 깊어진 빅수납 침대프레임 3colors, SS/D/Q,K",
+          "brand": "오늘의집 layer",
+          "is_self": true,
+          "users": 10,
+          "gmv": 5016800
+        },
+        {
+          "pid": "2093235",
+          "name": "[오늘의집 단독] 로우슬립 저상형 침대프레임 MS/S/SS/D/Q/K/LK (높이선택)",
+          "brand": "바스포르",
+          "is_self": false,
+          "users": 9,
+          "gmv": 1359000
+        },
+        {
+          "pid": "4066866",
+          "name": "[오늘의집 단독] 모보 패브릭 리프트업 수납 침대 프레임 SS/D/Q 2colors",
+          "brand": "눅텐",
+          "is_self": false,
+          "users": 6,
+          "gmv": 2397400
+        },
+        {
+          "pid": "2352818",
+          "name": "[오늘의집단독] 20%쿠폰ㅣ드레스덴 조야패브릭 호텔식 침대프레임 SS/Q/K/LK/CK",
+          "brand": "데일리리빙",
+          "is_self": false,
+          "users": 6,
+          "gmv": 1744000
+        },
+        {
+          "pid": "3603649",
+          "name": "[오늘의집 단독] 단하루 103,200원 노엘 반자동 리프트업 통수납 침대프레임 SS/Q",
+          "brand": "크라운퍼니쳐",
+          "is_self": false,
+          "users": 6,
+          "gmv": 1563000
+        }
+      ]
     }
   },
   "mat_to_frame_summary": {
@@ -973,47 +973,47 @@
   "comp_frame_dest": {
     "comp_pid": "2352818",
     "comp_name": "데일리리빙 드레스덴(프레임 최대경쟁)",
-    "buyers": 4204,
+    "buyers": 4178,
     "dest": [
       {
         "pid": "1590911",
         "name": "허리 디스크 환자가 만든 매트리스 S/SS/Q/K/LK 미디엄하드 S",
         "brand": "수면밀도",
         "is_self": false,
-        "users": 326,
-        "gmv": 204938400
+        "users": 327,
+        "gmv": 205917200
       },
       {
         "pid": "opt",
         "name": "데일리리빙 프레임옵션 매트리스",
         "brand": "데일리리빙",
         "is_self": false,
-        "users": 178,
-        "gmv": 21459000
+        "users": 175,
+        "gmv": 21132000
       },
       {
         "pid": "425266",
         "name": "[오늘의집 단독]허리가 편안한 포켓스프링 독립스프링 매트리스 25cm S/SS/Q/K/LK",
         "brand": "먼데이하우스",
         "is_self": false,
-        "users": 112,
-        "gmv": 26893000
+        "users": 113,
+        "gmv": 27155000
       },
       {
         "pid": "858905",
         "name": "[오늘의집 단독] 더매직 허리부담완화 포켓스프링매트리스 S/SS/D/Q/K/LK",
         "brand": "웰퍼니쳐",
         "is_self": false,
-        "users": 83,
-        "gmv": 39405900
+        "users": 82,
+        "gmv": 38906900
       },
       {
         "pid": "329364",
         "name": "지정일배송/무료설치ㅣ편안한 제주 25cm 본넬스프링 매트리스 S/SS/Q/K/LK",
         "brand": "휴도",
         "is_self": false,
-        "users": 53,
-        "gmv": 12710900
+        "users": 52,
+        "gmv": 12582900
       },
       {
         "pid": "4251855",
@@ -1028,8 +1028,8 @@
         "name": "[오늘의집 단독] 얼티마 하이브리드 스프링 침대 매트리스 25cm (S,SS,Q,K)",
         "brand": "지누스",
         "is_self": false,
-        "users": 42,
-        "gmv": 14574000
+        "users": 41,
+        "gmv": 14234000
       },
       {
         "pid": "111255",
@@ -1037,7 +1037,7 @@
         "brand": "퀵슬립",
         "is_self": false,
         "users": 39,
-        "gmv": 19895000
+        "gmv": 19942900
       },
       {
         "pid": "2166667",
@@ -1045,14 +1045,14 @@
         "brand": "금성침대",
         "is_self": false,
         "users": 37,
-        "gmv": 18568700
+        "gmv": 18897700
       }
     ]
   },
   "comp_mattress_dest": {
     "comp_pid": "1590911",
     "comp_name": "수면밀도(매트리스 최대경쟁)",
-    "buyers": 4986,
+    "buyers": 4974,
     "dest": [
       {
         "pid": "2352818",
@@ -1060,31 +1060,31 @@
         "brand": "데일리리빙",
         "is_self": false,
         "users": 326,
-        "gmv": 109311000
+        "gmv": 109222000
       },
       {
         "pid": "2093235",
         "name": "[오늘의집 단독] 로우슬립 저상형 침대프레임 MS/S/SS/D/Q/K/LK (높이선택)",
         "brand": "바스포르",
         "is_self": false,
-        "users": 122,
-        "gmv": 20461500
+        "users": 124,
+        "gmv": 20768500
       },
       {
         "pid": "3603649",
         "name": "[오늘의집 단독] 단하루 103,200원 노엘 반자동 리프트업 통수납 침대프레임 SS/Q",
         "brand": "크라운퍼니쳐",
         "is_self": false,
-        "users": 109,
-        "gmv": 31588000
+        "users": 108,
+        "gmv": 31359000
       },
       {
         "pid": "1786951",
-        "name": "[오늘의집 단독] 단하루 91,560원 노아 06 빅서랍 수납침대 프레임 SS/Q 매트선택",
+        "name": "[오늘의집 단독] 단하루 89,380원 노아 06 빅서랍 수납침대 프레임 SS/Q 매트선택",
         "brand": "크라운퍼니쳐",
         "is_self": false,
-        "users": 91,
-        "gmv": 20452000
+        "users": 92,
+        "gmv": 20601000
       },
       {
         "pid": "3953680",
@@ -1099,24 +1099,24 @@
         "name": "허리 디스크 환자가 만든 침대 프레임",
         "brand": "수면밀도",
         "is_self": false,
-        "users": 66,
-        "gmv": 54791000
+        "users": 65,
+        "gmv": 53872000
+      },
+      {
+        "pid": "673573",
+        "name": "[오늘의집 단독] 국내제작|레온 프리미엄 빅수납 호텔 침대 프레임(매트제외)SS/Q/K/L",
+        "brand": "삼익가구",
+        "is_self": false,
+        "users": 63,
+        "gmv": 35852600
       },
       {
         "pid": "324336",
-        "name": "[오늘의집 단독] 협탁무료증정 에디트 헤드리스 평상형침대프레임 SS/Q,K 호환 매트선택",
+        "name": "[오늘의집 단독] 단하루 94,000원 에디트 헤드리스 평상형침대프레임 SS/Q,K 호환",
         "brand": "크라운퍼니쳐",
         "is_self": false,
-        "users": 65,
-        "gmv": 10045000
-      },
-      {
-        "pid": "1243313",
-        "name": "바른 수납 침대프레임, 무헤드/LED헤드, SS/Q",
-        "brand": "오늘의집 layer",
-        "is_self": true,
         "users": 63,
-        "gmv": 22227320
+        "gmv": 9817000
       }
     ]
   },
@@ -1124,26 +1124,26 @@
     {
       "brand": "크라운퍼니쳐",
       "is_self": false,
-      "frame_buyers": 14606,
-      "same_brand_mat": 3035,
-      "rate_pct": 20.8,
-      "opt_match_pct": 44.6,
+      "frame_buyers": 14597,
+      "same_brand_mat": 3045,
+      "rate_pct": 20.9,
+      "opt_match_pct": 44.7,
       "underest": true
     },
     {
       "brand": "먼데이하우스",
       "is_self": false,
-      "frame_buyers": 8471,
-      "same_brand_mat": 2074,
-      "rate_pct": 24.5,
+      "frame_buyers": 8464,
+      "same_brand_mat": 2069,
+      "rate_pct": 24.4,
       "opt_match_pct": 78.9,
       "underest": true
     },
     {
       "brand": "오늘의집 layer",
       "is_self": true,
-      "frame_buyers": 7644,
-      "same_brand_mat": 2052,
+      "frame_buyers": 7658,
+      "same_brand_mat": 2055,
       "rate_pct": 26.8,
       "opt_match_pct": 100.0,
       "underest": false
@@ -1151,82 +1151,82 @@
     {
       "brand": "데일리리빙",
       "is_self": false,
-      "frame_buyers": 15915,
-      "same_brand_mat": 1692,
-      "rate_pct": 10.6,
+      "frame_buyers": 15896,
+      "same_brand_mat": 1698,
+      "rate_pct": 10.7,
       "opt_match_pct": 85.7,
       "underest": true
     },
     {
       "brand": "삼익가구",
       "is_self": false,
-      "frame_buyers": 7650,
-      "same_brand_mat": 1172,
+      "frame_buyers": 7647,
+      "same_brand_mat": 1169,
       "rate_pct": 15.3,
-      "opt_match_pct": 72.8,
+      "opt_match_pct": 72.9,
       "underest": true
     },
     {
       "brand": "퍼니코",
       "is_self": false,
-      "frame_buyers": 4372,
-      "same_brand_mat": 1064,
-      "rate_pct": 24.3,
+      "frame_buyers": 4360,
+      "same_brand_mat": 1057,
+      "rate_pct": 24.2,
       "opt_match_pct": 94.7,
       "underest": false
     },
     {
       "brand": "바스포르",
       "is_self": false,
-      "frame_buyers": 9070,
-      "same_brand_mat": 726,
+      "frame_buyers": 9075,
+      "same_brand_mat": 723,
       "rate_pct": 8.0,
-      "opt_match_pct": 96.2,
+      "opt_match_pct": 96.3,
       "underest": false
     },
     {
       "brand": "휴도",
       "is_self": false,
-      "frame_buyers": 3153,
-      "same_brand_mat": 663,
-      "rate_pct": 21.0,
-      "opt_match_pct": 71.0,
+      "frame_buyers": 3147,
+      "same_brand_mat": 658,
+      "rate_pct": 20.9,
+      "opt_match_pct": 71.2,
       "underest": true
     },
     {
       "brand": "베디스",
       "is_self": false,
-      "frame_buyers": 2243,
-      "same_brand_mat": 644,
-      "rate_pct": 28.7,
-      "opt_match_pct": 97.9,
+      "frame_buyers": 2239,
+      "same_brand_mat": 647,
+      "rate_pct": 28.9,
+      "opt_match_pct": 98.0,
       "underest": false
     },
     {
       "brand": "웰퍼니쳐",
       "is_self": false,
-      "frame_buyers": 3310,
-      "same_brand_mat": 626,
+      "frame_buyers": 3322,
+      "same_brand_mat": 628,
       "rate_pct": 18.9,
-      "opt_match_pct": 98.0,
+      "opt_match_pct": 98.1,
       "underest": false
     },
     {
       "brand": "지누스",
       "is_self": false,
-      "frame_buyers": 3300,
-      "same_brand_mat": 500,
-      "rate_pct": 15.2,
+      "frame_buyers": 3286,
+      "same_brand_mat": 495,
+      "rate_pct": 15.1,
       "opt_match_pct": 100.0,
       "underest": false
     },
     {
       "brand": "알파침대",
       "is_self": false,
-      "frame_buyers": 1634,
-      "same_brand_mat": 454,
-      "rate_pct": 27.8,
-      "opt_match_pct": 89.1,
+      "frame_buyers": 1626,
+      "same_brand_mat": 451,
+      "rate_pct": 27.7,
+      "opt_match_pct": 89.0,
       "underest": true
     }
   ],
@@ -1245,24 +1245,24 @@
         "frame_name": "basic 바른수납",
         "tier": "basic",
         "option_name": "[10% 할인] 바른 매트리스 미디엄소프트 SS (25cm)",
-        "qty": 97,
-        "gmv": 17460000
+        "qty": 96,
+        "gmv": 17280000
       },
       {
         "frame_pid": "1243313",
         "frame_name": "basic 바른수납",
         "tier": "basic",
         "option_name": "[10% 할인] 바른 매트리스 하드 SS (22cm)",
-        "qty": 104,
-        "gmv": 13613600
+        "qty": 106,
+        "gmv": 13875400
       },
       {
         "frame_pid": "1243313",
         "frame_name": "basic 바른수납",
         "tier": "basic",
         "option_name": "[10% 할인] 바른 매트리스 미디엄하드 Q (26cm)",
-        "qty": 51,
-        "gmv": 12393000
+        "qty": 53,
+        "gmv": 12879000
       },
       {
         "frame_pid": "1243313",
@@ -1317,8 +1317,8 @@
         "frame_name": "basic 바른수납",
         "tier": "basic",
         "option_name": "[10% 할인] 바른 매트리스 하드 Q (22cm)",
-        "qty": 14,
-        "gmv": 2444400
+        "qty": 15,
+        "gmv": 2619000
       },
       {
         "frame_pid": "1243313",
@@ -1404,6 +1404,14 @@
         "frame_pid": "1302615",
         "frame_name": "1302615",
         "tier": "refine",
+        "option_name": "[10% 할인] 리파인 알러지케어 매트리스 미디엄하드 Q (20cm)",
+        "qty": 2,
+        "gmv": 665820
+      },
+      {
+        "frame_pid": "1302615",
+        "frame_name": "1302615",
+        "tier": "refine",
         "option_name": "[10% 할인] 리파인 알러지케어 매트리스 미디엄하드 D (20cm)",
         "qty": 2,
         "gmv": 611820
@@ -1439,14 +1447,6 @@
         "option_name": "[10% 할인] 리파인 알러지케어 매트리스 미디엄소프트 K (20cm)",
         "qty": 1,
         "gmv": 359910
-      },
-      {
-        "frame_pid": "1302615",
-        "frame_name": "1302615",
-        "tier": "refine",
-        "option_name": "[10% 할인] 리파인 알러지케어 매트리스 미디엄하드 Q (20cm)",
-        "qty": 1,
-        "gmv": 332910
       },
       {
         "frame_pid": "1302615",
@@ -1501,8 +1501,8 @@
         "frame_name": "refine 빅수납호텔",
         "tier": "refine",
         "option_name": "[20% 할인] 페이브 매트리스 미디엄 K (38cm)",
-        "qty": 5,
-        "gmv": 5960000
+        "qty": 4,
+        "gmv": 4768000
       },
       {
         "frame_pid": "2518275",
@@ -1517,8 +1517,8 @@
         "frame_name": "refine 빅수납호텔",
         "tier": "refine",
         "option_name": "[10% 할인] 리파인 유로탑 매트리스 미디엄하드 SS (30cm)",
-        "qty": 14,
-        "gmv": 4410000
+        "qty": 13,
+        "gmv": 4095000
       },
       {
         "frame_pid": "2518275",
@@ -1697,6 +1697,14 @@
         "gmv": 225000
       },
       {
+        "frame_pid": "3602793",
+        "frame_name": "refine 저상형",
+        "tier": "refine",
+        "option_name": "[10%할인] 바른 매트리스 미디엄소프트 SS (25cm)",
+        "qty": 1,
+        "gmv": 180000
+      },
+      {
         "frame_pid": "3621320",
         "frame_name": "refine 파티션",
         "tier": "refine",
@@ -1757,16 +1765,16 @@
         "frame_name": "refine 빅수납",
         "tier": "refine",
         "option_name": "[10% 할인] 바른 매트리스 미디엄하드 SS (26cm)",
-        "qty": 92,
-        "gmv": 16560000
+        "qty": 91,
+        "gmv": 16380000
       },
       {
         "frame_pid": "3858646",
         "frame_name": "refine 빅수납",
         "tier": "refine",
         "option_name": "[10% 할인] 바른 매트리스 미디엄소프트 SS (25cm)",
-        "qty": 66,
-        "gmv": 11880000
+        "qty": 67,
+        "gmv": 12060000
       },
       {
         "frame_pid": "3858646",
@@ -1789,24 +1797,16 @@
         "frame_name": "refine 빅수납",
         "tier": "refine",
         "option_name": "[10% 할인] 바른 매트리스 미디엄하드 D (26cm)",
-        "qty": 34,
-        "gmv": 7650000
+        "qty": 32,
+        "gmv": 7200000
       },
       {
         "frame_pid": "3858646",
         "frame_name": "refine 빅수납",
         "tier": "refine",
         "option_name": "[10% 할인] 리파인 유로탑 매트리스 미디엄하드 D (30cm)",
-        "qty": 15,
-        "gmv": 6075000
-      },
-      {
-        "frame_pid": "3858646",
-        "frame_name": "refine 빅수납",
-        "tier": "refine",
-        "option_name": "[10% 할인] 리파인 유로탑 매트리스 미디엄하드 K (30cm)",
-        "qty": 9,
-        "gmv": 4617000
+        "qty": 16,
+        "gmv": 6480000
       },
       {
         "frame_pid": "3858646",
@@ -1815,6 +1815,14 @@
         "option_name": "[10% 할인] 바른 매트리스 미디엄소프트 D (25cm)",
         "qty": 20,
         "gmv": 4500000
+      },
+      {
+        "frame_pid": "3858646",
+        "frame_name": "refine 빅수납",
+        "tier": "refine",
+        "option_name": "[10% 할인] 리파인 유로탑 매트리스 미디엄하드 K (30cm)",
+        "qty": 8,
+        "gmv": 4104000
       },
       {
         "frame_pid": "3858646",
@@ -1980,7 +1988,7 @@
         "frame_pid": "3898593",
         "frame_name": "studio 코타수납",
         "tier": "studio",
-        "option_name": "[특가할인] 페이브 매트리스 미디엄 Q",
+        "option_name": "[20%할인] 페이브 매트리스 미디엄 Q",
         "qty": 3,
         "gmv": 3096000
       },
@@ -1988,7 +1996,7 @@
         "frame_pid": "3898593",
         "frame_name": "studio 코타수납",
         "tier": "studio",
-        "option_name": "[특가할인] 페이브 매트리스 미디엄하드 LK",
+        "option_name": "[20%할인] 페이브 매트리스 미디엄하드 LK",
         "qty": 2,
         "gmv": 2535000
       },
@@ -1996,7 +2004,7 @@
         "frame_pid": "3898593",
         "frame_name": "studio 코타수납",
         "tier": "studio",
-        "option_name": "[특가할인] 리파인 유로탑 매트리스 미디엄하드 Q (30cm)",
+        "option_name": "[10%할인] 리파인 유로탑 매트리스 미디엄하드 Q (30cm)",
         "qty": 3,
         "gmv": 1359900
       },
@@ -2004,7 +2012,7 @@
         "frame_pid": "3898593",
         "frame_name": "studio 코타수납",
         "tier": "studio",
-        "option_name": "[특가할인] 페이브 매트리스 미디엄 LK",
+        "option_name": "[20%할인] 페이브 매트리스 미디엄 LK",
         "qty": 1,
         "gmv": 1352000
       },
@@ -2012,7 +2020,7 @@
         "frame_pid": "3898593",
         "frame_name": "studio 코타수납",
         "tier": "studio",
-        "option_name": "[특가할인] 페이브 매트리스 미디엄소프트 LK",
+        "option_name": "[20%할인] 페이브 매트리스 미디엄소프트 LK",
         "qty": 1,
         "gmv": 1352000
       },
@@ -2020,7 +2028,7 @@
         "frame_pid": "3898593",
         "frame_name": "studio 코타수납",
         "tier": "studio",
-        "option_name": "[특가할인] 페이브 매트리스 미디엄 K",
+        "option_name": "[20%할인] 페이브 매트리스 미디엄 K",
         "qty": 1,
         "gmv": 1192000
       },
@@ -2028,7 +2036,7 @@
         "frame_pid": "3898593",
         "frame_name": "studio 코타수납",
         "tier": "studio",
-        "option_name": "[특가할인] 페이브 매트리스 미디엄소프트 Q",
+        "option_name": "[20%할인] 페이브 매트리스 미디엄소프트 Q",
         "qty": 1,
         "gmv": 1032000
       },
@@ -2036,7 +2044,7 @@
         "frame_pid": "3898593",
         "frame_name": "studio 코타수납",
         "tier": "studio",
-        "option_name": "[특가할인] 페이브 매트리스 미디엄 SS",
+        "option_name": "[20%할인] 페이브 매트리스 미디엄 SS",
         "qty": 1,
         "gmv": 693000
       },
@@ -2044,7 +2052,7 @@
         "frame_pid": "3898593",
         "frame_name": "studio 코타수납",
         "tier": "studio",
-        "option_name": "[특가할인] 리파인 유로탑 매트리스 미디엄소프트 K (30cm)",
+        "option_name": "[10%할인] 리파인 유로탑 매트리스 미디엄소프트 K (30cm)",
         "qty": 1,
         "gmv": 529900
       },
@@ -2098,8 +2106,8 @@
       }
     ],
     "total": {
-      "qty": 1143,
-      "gmv": 313079160
+      "qty": 1145,
+      "gmv": 312269470
     },
     "window": "최근 3개월",
     "note": "전 layer 침대프레임(basic/refine/studio)의 추가옵션 매트리스 전수. 상품별·옵션별 세부."
@@ -2178,19 +2186,19 @@
           },
           {
             "yyyymm": "202612",
-            "frame_qty": 57,
-            "attach_qty": 15,
-            "acc_qty": 13,
+            "frame_qty": 69,
+            "attach_qty": 18,
+            "acc_qty": 15,
             "unknown_qty": 0,
-            "frame_gmv": 23573000,
-            "attach_gmv": 4175910,
-            "acc_gmv": 216700,
-            "rate_pct": 26.3
+            "frame_gmv": 27931000,
+            "attach_gmv": 4940910,
+            "acc_gmv": 252500,
+            "rate_pct": 26.1
           }
         ],
-        "frame_qty": 2129,
-        "attach_qty": 688,
-        "attach_gmv": 177618600,
+        "frame_qty": 2141,
+        "attach_qty": 691,
+        "attach_gmv": 178383600,
         "unknown_qty": 0,
         "rate_pct": 32.3
       },
@@ -2266,19 +2274,19 @@
           },
           {
             "yyyymm": "202612",
-            "frame_qty": 74,
-            "attach_qty": 27,
-            "acc_qty": 13,
+            "frame_qty": 96,
+            "attach_qty": 34,
+            "acc_qty": 20,
             "unknown_qty": 0,
-            "frame_gmv": 20382600,
-            "attach_gmv": 5503710,
-            "acc_gmv": 200700,
-            "rate_pct": 36.5
+            "frame_gmv": 26180400,
+            "attach_gmv": 6651110,
+            "acc_gmv": 300000,
+            "rate_pct": 35.4
           }
         ],
-        "frame_qty": 3336,
-        "attach_qty": 974,
-        "attach_gmv": 202747600,
+        "frame_qty": 3358,
+        "attach_qty": 981,
+        "attach_gmv": 203895000,
         "unknown_qty": 0,
         "rate_pct": 29.2
       },
@@ -2354,17 +2362,17 @@
           },
           {
             "yyyymm": "202612",
-            "frame_qty": 17,
+            "frame_qty": 18,
             "attach_qty": 4,
             "acc_qty": 28,
             "unknown_qty": 0,
-            "frame_gmv": 10713000,
+            "frame_gmv": 11052000,
             "attach_gmv": 1791000,
-            "acc_gmv": 4912900,
-            "rate_pct": 23.5
+            "acc_gmv": 4899300,
+            "rate_pct": 22.2
           }
         ],
-        "frame_qty": 557,
+        "frame_qty": 558,
         "attach_qty": 107,
         "attach_gmv": 54914470,
         "unknown_qty": 0,
@@ -2442,21 +2450,109 @@
           },
           {
             "yyyymm": "202612",
-            "frame_qty": 10,
+            "frame_qty": 11,
             "attach_qty": 0,
-            "acc_qty": 22,
+            "acc_qty": 25,
             "unknown_qty": 0,
-            "frame_gmv": 8670000,
+            "frame_gmv": 9570000,
             "attach_gmv": 0,
-            "acc_gmv": 4093500,
+            "acc_gmv": 4519400,
             "rate_pct": 0.0
           }
         ],
-        "frame_qty": 260,
+        "frame_qty": 261,
         "attach_qty": 10,
         "attach_gmv": 11920000,
         "unknown_qty": 0,
         "rate_pct": 3.8
+      },
+      {
+        "pid": "3748221",
+        "name": "studio 페이브수납",
+        "months": [
+          {
+            "yyyymm": "202606",
+            "frame_qty": 97,
+            "attach_qty": 1,
+            "acc_qty": 79,
+            "unknown_qty": 0,
+            "frame_gmv": 86850000,
+            "attach_gmv": 1352000,
+            "acc_gmv": 10152700,
+            "rate_pct": 1.0
+          },
+          {
+            "yyyymm": "202607",
+            "frame_qty": 74,
+            "attach_qty": 3,
+            "acc_qty": 94,
+            "unknown_qty": 0,
+            "frame_gmv": 65660000,
+            "attach_gmv": 3896000,
+            "acc_gmv": 14626200,
+            "rate_pct": 4.1
+          },
+          {
+            "yyyymm": "202608",
+            "frame_qty": 60,
+            "attach_qty": 2,
+            "acc_qty": 89,
+            "unknown_qty": 0,
+            "frame_gmv": 52600000,
+            "attach_gmv": 2544000,
+            "acc_gmv": 13747200,
+            "rate_pct": 3.3
+          },
+          {
+            "yyyymm": "202609",
+            "frame_qty": 48,
+            "attach_qty": 3,
+            "acc_qty": 68,
+            "unknown_qty": 0,
+            "frame_gmv": 43410000,
+            "attach_gmv": 3416000,
+            "acc_gmv": 11106800,
+            "rate_pct": 6.2
+          },
+          {
+            "yyyymm": "202610",
+            "frame_qty": 53,
+            "attach_qty": 2,
+            "acc_qty": 78,
+            "unknown_qty": 0,
+            "frame_gmv": 48670000,
+            "attach_gmv": 2384000,
+            "acc_gmv": 12611600,
+            "rate_pct": 3.8
+          },
+          {
+            "yyyymm": "202611",
+            "frame_qty": 43,
+            "attach_qty": 1,
+            "acc_qty": 65,
+            "unknown_qty": 0,
+            "frame_gmv": 39030000,
+            "attach_gmv": 1192000,
+            "acc_gmv": 9967400,
+            "rate_pct": 2.3
+          },
+          {
+            "yyyymm": "202612",
+            "frame_qty": 5,
+            "attach_qty": 0,
+            "acc_qty": -2,
+            "unknown_qty": 0,
+            "frame_gmv": 4320000,
+            "attach_gmv": 0,
+            "acc_gmv": 2100,
+            "rate_pct": 0.0
+          }
+        ],
+        "frame_qty": 380,
+        "attach_qty": 12,
+        "attach_gmv": 14784000,
+        "unknown_qty": 0,
+        "rate_pct": 3.2
       },
       {
         "pid": "3898593",
@@ -2531,106 +2627,18 @@
           {
             "yyyymm": "202612",
             "frame_qty": 22,
-            "attach_qty": 3,
-            "acc_qty": 47,
+            "attach_qty": 2,
+            "acc_qty": 44,
             "unknown_qty": 0,
-            "frame_gmv": 20060000,
-            "attach_gmv": 1833800,
-            "acc_gmv": 7256900,
-            "rate_pct": 13.6
+            "frame_gmv": 19960000,
+            "attach_gmv": 650800,
+            "acc_gmv": 6980000,
+            "rate_pct": 9.1
           }
         ],
         "frame_qty": 538,
-        "attach_qty": 18,
-        "attach_gmv": 19793800,
-        "unknown_qty": 0,
-        "rate_pct": 3.3
-      },
-      {
-        "pid": "3748221",
-        "name": "studio 페이브수납",
-        "months": [
-          {
-            "yyyymm": "202606",
-            "frame_qty": 97,
-            "attach_qty": 1,
-            "acc_qty": 79,
-            "unknown_qty": 0,
-            "frame_gmv": 86850000,
-            "attach_gmv": 1352000,
-            "acc_gmv": 10152700,
-            "rate_pct": 1.0
-          },
-          {
-            "yyyymm": "202607",
-            "frame_qty": 74,
-            "attach_qty": 3,
-            "acc_qty": 94,
-            "unknown_qty": 0,
-            "frame_gmv": 65660000,
-            "attach_gmv": 3896000,
-            "acc_gmv": 14626200,
-            "rate_pct": 4.1
-          },
-          {
-            "yyyymm": "202608",
-            "frame_qty": 60,
-            "attach_qty": 2,
-            "acc_qty": 89,
-            "unknown_qty": 0,
-            "frame_gmv": 52600000,
-            "attach_gmv": 2544000,
-            "acc_gmv": 13747200,
-            "rate_pct": 3.3
-          },
-          {
-            "yyyymm": "202609",
-            "frame_qty": 48,
-            "attach_qty": 3,
-            "acc_qty": 68,
-            "unknown_qty": 0,
-            "frame_gmv": 43410000,
-            "attach_gmv": 3416000,
-            "acc_gmv": 11106800,
-            "rate_pct": 6.2
-          },
-          {
-            "yyyymm": "202610",
-            "frame_qty": 53,
-            "attach_qty": 2,
-            "acc_qty": 78,
-            "unknown_qty": 0,
-            "frame_gmv": 48670000,
-            "attach_gmv": 2384000,
-            "acc_gmv": 12611600,
-            "rate_pct": 3.8
-          },
-          {
-            "yyyymm": "202611",
-            "frame_qty": 43,
-            "attach_qty": 1,
-            "acc_qty": 65,
-            "unknown_qty": 0,
-            "frame_gmv": 39030000,
-            "attach_gmv": 1192000,
-            "acc_gmv": 9967400,
-            "rate_pct": 2.3
-          },
-          {
-            "yyyymm": "202612",
-            "frame_qty": 3,
-            "attach_qty": 0,
-            "acc_qty": -4,
-            "unknown_qty": 0,
-            "frame_gmv": 2420000,
-            "attach_gmv": 0,
-            "acc_gmv": -341900,
-            "rate_pct": 0.0
-          }
-        ],
-        "frame_qty": 378,
-        "attach_qty": 12,
-        "attach_gmv": 14784000,
+        "attach_qty": 17,
+        "attach_gmv": 18610800,
         "unknown_qty": 0,
         "rate_pct": 3.2
       }
